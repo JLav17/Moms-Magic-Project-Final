@@ -1,2 +1,1 @@
-# Moms-Magic-Project-Final
-My Final Project
+Food Delivery Management Source Code
